@@ -1,3 +1,40 @@
 {
-  "mcpServers": {}
+  "mcpServers": {
+    "leantime": {
+      "command": "node",
+      "args": [
+        "/Volumes/RAID5/Projects/_tools/nanoclaw/leantime-mcp/dist/index.js"
+      ],
+      "env": {
+        "LEANTIME_URL": "http://host.docker.internal:8081",
+        "LEANTIME_API_KEY": "lt_l2XcWGD99d2aDezelpSfgalBrvvXypO0_xnOVT4P6UOt3s50omvQSWtnM0Zp4ebSp",
+        "LEANTIME_USER_ID": "1",
+        "LEANTIME_DB_HOST": "127.0.0.1",
+        "LEANTIME_DB_USER": "leantime",
+        "LEANTIME_DB_PASSWORD": "leantime_password",
+        "LEANTIME_DB_NAME": "leantime"
+      }
+    },
+    "google-calendar": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cocal/google-calendar-mcp"
+      ],
+      "env": {
+        "GOOGLE_CALENDAR_MCP_TOKEN_PATH": "/Volumes/RAID5/Projects/_tools/nanoclaw/config/google-calendar-mcp/tokens.json",
+        "GOOGLE_OAUTH_CREDENTIALS": "/Volumes/RAID5/Projects/_tools/nanoclaw/config/google-calendar-mcp/gcp-oauth.keys.json"
+      }
+    },
+    "gmail": {
+      "command": "node",
+      "args": [
+        "/Volumes/RAID5/Projects/_tools/nanoclaw/gmail-mcp/node_modules/@gongrzhe/server-gmail-autoauth-mcp/dist/index.js"
+      ],
+      "env": {
+        "GMAIL_OAUTH_PATH": "/Volumes/RAID5/Projects/_tools/nanoclaw/config/gmail-mcp/gcp-oauth.keys.json",
+        "GMAIL_CREDENTIALS_PATH": "/Volumes/RAID5/Projects/_tools/nanoclaw/config/gmail-mcp/credentials.json"
+      }
+    }
+  }
 }
