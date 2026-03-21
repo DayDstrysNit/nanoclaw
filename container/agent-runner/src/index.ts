@@ -373,6 +373,13 @@ async function runQuery(
     globalClaudeMd = fs.readFileSync(globalClaudeMdPath, 'utf-8');
   }
 
+  // Load group INSTRUCTIONS.md as additional system context (Executive Assistant instructions)
+  const groupInstructionsPath = '/workspace/group/INSTRUCTIONS.md';
+  let groupInstructions: string | undefined;
+  if (fs.existsSync(groupInstructionsPath)) {
+    groupInstructions = fs.readFileSync(groupInstructionsPath, 'utf-8');
+  }
+
   // Discover additional directories mounted at /workspace/extra/*
   // These are passed to the SDK so their CLAUDE.md files are loaded automatically
   const extraDirs: string[] = [];
@@ -392,12 +399,17 @@ async function runQuery(
   for await (const message of query({
     prompt: stream,
     options: {
+      model: 'claude-sonnet-4-5',
       cwd: '/workspace/group',
       additionalDirectories: extraDirs.length > 0 ? extraDirs : undefined,
       resume: sessionId,
       resumeSessionAt: resumeAt,
-      systemPrompt: globalClaudeMd
-        ? { type: 'preset' as const, preset: 'claude_code' as const, append: globalClaudeMd }
+      systemPrompt: (globalClaudeMd || groupInstructions)
+        ? { 
+            type: 'preset' as const, 
+            preset: 'claude_code' as const, 
+            append: (globalClaudeMd || '') + (groupInstructions ? `\n\n${groupInstructions}` : '') 
+          }
         : undefined,
       allowedTools: [
         'Bash',
@@ -407,7 +419,10 @@ async function runQuery(
         'TeamCreate', 'TeamDelete', 'SendMessage',
         'TodoWrite', 'ToolSearch', 'Skill',
         'NotebookEdit',
-        'mcp__nanoclaw__*'
+        'mcp__nanoclaw__*',
+        'mcp__ollama__*',
+        'mcp__gmail__*',
+        'mcp__google-calendar__*',
       ],
       env: sdkEnv,
       permissionMode: 'bypassPermissions',
@@ -421,6 +436,38 @@ async function runQuery(
             NANOCLAW_CHAT_JID: containerInput.chatJid,
             NANOCLAW_GROUP_FOLDER: containerInput.groupFolder,
             NANOCLAW_IS_MAIN: containerInput.isMain ? '1' : '0',
+          },
+        },
+        leantime: {
+          command: 'node',
+          args: ['/workspace/project/leantime-mcp/dist/index.js'],
+          env: {
+            LEANTIME_URL: 'http://host.docker.internal:8081',
+            LEANTIME_API_KEY: 'lt_l2XcWGD99d2aDezelpSfgalBrvvXypO0_xnOVT4P6UOt3s50omvQSWtnM0Zp4ebSp',
+            LEANTIME_USER_ID: '1',
+          },
+        },
+        'google-calendar': {
+          command: 'npx',
+          args: ['-y', '@cocal/google-calendar-mcp'],
+          env: {
+            GOOGLE_CALENDAR_MCP_TOKEN_PATH: '/home/node/.claude/google-calendar-tokens.json',
+            GOOGLE_OAUTH_CREDENTIALS: '/workspace/project/config/google-calendar-mcp/gcp-oauth.keys.json',
+          },
+        },
+        'gmail': {
+          command: 'node',
+          args: ['/workspace/project/gmail-mcp/node_modules/@gongrzhe/server-gmail-autoauth-mcp/dist/index.js'],
+          env: {
+            GMAIL_OAUTH_PATH: '/workspace/project/config/gmail-mcp/gcp-oauth.keys.json',
+            GMAIL_CREDENTIALS_PATH: '/home/node/.claude/gmail-credentials/credentials.json',
+          },
+        },
+        ollama: {
+          command: 'node',
+          args: [path.join(path.dirname(mcpServerPath), 'ollama-mcp-stdio.js')],
+          env: {
+            OLLAMA_HOST: 'http://host.docker.internal:11434',
           },
         },
       },
