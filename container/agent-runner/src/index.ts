@@ -468,6 +468,7 @@ async function runQuery(
           args: [path.join(path.dirname(mcpServerPath), 'ollama-mcp-stdio.js')],
           env: {
             OLLAMA_HOST: 'http://host.docker.internal:11434',
+            VANE_HOST: 'http://host.docker.internal:3010',
           },
         },
       },
