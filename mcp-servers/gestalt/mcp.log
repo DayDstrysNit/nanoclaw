@@ -1,0 +1,5 @@
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[DEBUG] CWD: /Volumes/RAID5/Projects/_tools/nanoclaw/mcp-servers/gestalt
+[DEBUG] Files in CWD: [ '.env', '.gitignore', 'dist', 'mcp.log', 'node_modules' ]
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[DEBUG] SUPABASE_SERVICE_ROLE_KEY: sb_secret_N7UND0UgjKTVK-Uodkm0Hg_xSvEMPvz

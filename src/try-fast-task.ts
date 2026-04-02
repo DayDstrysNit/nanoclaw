@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { logger } from './logger.js';
 import { openRouter } from './openrouter-client.js';
+import { TIMEZONE } from './config.js';
 import { NewMessage } from './types.js';
 
 export async function tryFastTask(
@@ -17,6 +18,19 @@ export async function tryFastTask(
   if (!latestMessage) return null;
 
   const content = latestMessage.content.trim().toLowerCase();
+
+  // Date/day/time questions should use the full Kal path, which includes
+  // richer conversation context and timezone metadata.
+  const isTemporalQuery =
+    /\b(today|tomorrow|yesterday|date|day|weekday|time|timezone|current date|current time)\b/i.test(
+      content,
+    ) ||
+    /\bwhat\s+day\s+is\s+it\b/i.test(content) ||
+    /\bwhat\s*(is|'s)?\s*the\s*date\b/i.test(content);
+
+  if (isTemporalQuery) {
+    return null;
+  }
 
   // Basic heuristics for simple queries that don't need Anthropic or tools
   const isFastHeuristic =
@@ -49,6 +63,26 @@ export async function tryFastTask(
   // Build the system prompt using the same files the container uses
   let systemPrompt =
     'You are Kal, a helpful, fast, and concise executive assistant.\n\n';
+
+  const now = new Date();
+  const localNow = now.toLocaleString('en-US', {
+    timeZone: TIMEZONE,
+    weekday: 'long',
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    hour: 'numeric',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: true,
+    timeZoneName: 'short',
+  });
+  const localDateIso = now.toLocaleDateString('en-CA', {
+    timeZone: TIMEZONE,
+  });
+  systemPrompt += `Current local reference time: ${localNow}\n`;
+  systemPrompt += `Current local reference date (YYYY-MM-DD): ${localDateIso}\n`;
+  systemPrompt += `Canonical timezone: ${TIMEZONE}\n\n`;
 
   try {
     const globalClaudePath = path.resolve(

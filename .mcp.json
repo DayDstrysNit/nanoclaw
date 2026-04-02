@@ -35,6 +35,16 @@
         "GMAIL_OAUTH_PATH": "/Volumes/RAID5/Projects/_tools/nanoclaw/config/gmail-mcp/gcp-oauth.keys.json",
         "GMAIL_CREDENTIALS_PATH": "/Volumes/RAID5/Projects/_tools/nanoclaw/config/gmail-mcp/credentials.json"
       }
+    },
+    "gestalt": {
+      "command": "node",
+      "args": [
+        "/Volumes/Nova/Projects/_me/gestalt/mcp/dist/index.js"
+      ],
+      "env": {
+        "SUPABASE_URL": "http://localhost:54321",
+        "SUPABASE_SERVICE_ROLE_KEY": "sb_secret_N7UND0UgjKTVK-Uodkm0Hg_xSvEMPvz"
+      }
     }
   }
 }

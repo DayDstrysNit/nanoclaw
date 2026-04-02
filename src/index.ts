@@ -78,6 +78,7 @@ let lastTimestamp = '';
 let sessions: Record<string, string> = {};
 let registeredGroups: Record<string, RegisteredGroup> = {};
 let lastAgentTimestamp: Record<string, string> = {};
+const lastCompactedSessionIdByGroup: Record<string, string | undefined> = {};
 let messageLoopRunning = false;
 
 const channels: Channel[] = [];
@@ -328,23 +329,34 @@ async function processGroupMessages(chatJid: string): Promise<boolean> {
   let hadError = false;
   let outputSentToUser = false;
   // --- Auto-Compaction ---
-  if (checkNeedsCompaction(group.folder, sessions[group.folder])) {
-    logger.info(
-      { group: group.name, sessionId: sessions[group.folder] },
-      'Auto-compacting session (exceeds threshold) before next query...',
-    );
-    await channel.sendMessage(
-      chatJid,
-      '*(Auto-compacting conversation history to save context space)*',
-    );
-
-    const compactOutput = await runAgent(group, '/compact', chatJid);
-
-    if (compactOutput === 'error') {
+  // Prevent repeated compaction loops: track last compacted sessionId
+  const lastCompactedSessionId = lastCompactedSessionIdByGroup[group.folder];
+  const currentSessionId = sessions[group.folder];
+  if (checkNeedsCompaction(group.folder, currentSessionId)) {
+    if (lastCompactedSessionId === currentSessionId) {
       logger.warn(
-        { group: group.name },
-        'Auto-compaction failed, proceeding with original prompt anyway',
+        { group: group.name, sessionId: currentSessionId },
+        'Session is still large after compaction; skipping repeated auto-compaction to avoid loop.'
       );
+    } else {
+      logger.info(
+        { group: group.name, sessionId: currentSessionId },
+        'Auto-compacting session (exceeds threshold) before next query...'
+      );
+      await channel.sendMessage(
+        chatJid,
+        '*(Auto-compacting conversation history to save context space)*',
+      );
+      const compactOutput = await runAgent(group, '/compact', chatJid);
+      if (compactOutput === 'error') {
+        logger.warn(
+          { group: group.name },
+          'Auto-compaction failed, proceeding with original prompt anyway',
+        );
+      } else {
+        // Save the sessionId that was just compacted
+        lastCompactedSessionIdByGroup[group.folder] = sessions[group.folder];
+      }
     }
   }
   // -----------------------
