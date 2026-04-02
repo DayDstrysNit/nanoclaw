@@ -73,6 +73,7 @@ import { Channel, NewMessage, RegisteredGroup } from './types.js';
 import { logger } from './logger.js';
 import { openRouter } from './openrouter-client.js';
 import { tryFastTask } from './try-fast-task.js';
+import { tryOpenRouterConversation } from './try-openrouter-conversation.js';
 
 // Re-export for backwards compatibility during refactor
 export { escapeXml, formatMessages } from './router.js';
@@ -311,6 +312,27 @@ async function processGroupMessages(chatJid: string): Promise<boolean> {
     await channel.sendMessage(
       chatJid,
       `${fastTaskResult.content}\n\n[Model: ${fastTaskResult.model}]`,
+    );
+    return true;
+  }
+
+  const openRouterConversationResult = await tryOpenRouterConversation(
+    missedMessages,
+    group.folder,
+    group.isMain === true,
+  );
+  if (openRouterConversationResult) {
+    lastAgentTimestamp[chatJid] =
+      missedMessages[missedMessages.length - 1].timestamp;
+    saveState();
+
+    logger.info(
+      { group: group.name },
+      'OpenRouter conversation route handled message, skipping container.',
+    );
+    await channel.sendMessage(
+      chatJid,
+      `${openRouterConversationResult.content}\n\n[Model: ${openRouterConversationResult.model}]`,
     );
     return true;
   }
