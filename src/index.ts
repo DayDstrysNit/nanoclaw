@@ -336,12 +336,12 @@ async function processGroupMessages(chatJid: string): Promise<boolean> {
     if (lastCompactedSessionId === currentSessionId) {
       logger.warn(
         { group: group.name, sessionId: currentSessionId },
-        'Session is still large after compaction; skipping repeated auto-compaction to avoid loop.'
+        'Session is still large after compaction; skipping repeated auto-compaction to avoid loop.',
       );
     } else {
       logger.info(
         { group: group.name, sessionId: currentSessionId },
-        'Auto-compacting session (exceeds threshold) before next query...'
+        'Auto-compacting session (exceeds threshold) before next query...',
       );
       await channel.sendMessage(
         chatJid,
