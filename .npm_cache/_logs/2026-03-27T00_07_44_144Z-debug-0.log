@@ -1,0 +1,699 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.16.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Volumes/RAID5/Projects/_tools/nanoclaw/.npmrc
+5 silly config load:file:/Users/murph/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install @types/better-sqlite3 @onecli-sh/sdk@0.2.0
+8 verbose argv "install" "@types/better-sqlite3" "@onecli-sh/sdk@0.2.0"
+9 verbose logfile logs-max:10 dir:/Volumes/RAID5/Projects/_tools/nanoclaw/.npm_cache/_logs/2026-03-27T00_07_44_144Z-
+10 verbose logfile /Volumes/RAID5/Projects/_tools/nanoclaw/.npm_cache/_logs/2026-03-27T00_07_44_144Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @onecli-sh/sdk@0.2.0
+15 silly packumentCache full:https://registry.npmjs.org/@onecli-sh%2fsdk cache-miss
+16 verbose shrinkwrap failed to load node_modules/.package-lock.json missing from node_modules: node_modules/@onecli-sh/sdk
+17 http fetch GET 200 https://registry.npmjs.org/@onecli-sh%2fsdk 1279ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/@onecli-sh%2fsdk set size:undefined disposed:false
+19 silly fetch manifest @types/better-sqlite3@^7.6.12
+20 silly packumentCache full:https://registry.npmjs.org/@types%2fbetter-sqlite3 cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/@types%2fbetter-sqlite3 185ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/@types%2fbetter-sqlite3 set size:undefined disposed:false
+23 silly placeDep ROOT @onecli-sh/sdk@0.2.0 REPLACE for: nanoclaw@1.2.27 want: 0.2.0
+24 silly placeDep ROOT @types/better-sqlite3@7.6.13 REPLACE for: nanoclaw@1.2.27 want: ^7.6.12
+25 silly fetch manifest fdir@^6.5.0
+26 silly packumentCache full:https://registry.npmjs.org/fdir cache-miss
+27 http fetch GET 200 https://registry.npmjs.org/fdir 137ms (cache miss)
+28 silly packumentCache full:https://registry.npmjs.org/fdir set size:undefined disposed:false
+29 silly fetch manifest picomatch@^4.0.3
+30 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+31 http fetch GET 200 https://registry.npmjs.org/picomatch 205ms (cache revalidated)
+32 silly packumentCache full:https://registry.npmjs.org/picomatch set size:126376 disposed:false
+33 silly placeDep ROOT fdir@6.5.0 OK for: tinyglobby@0.2.15 want: ^6.5.0
+34 silly reify moves {}
+35 silly audit bulk request {
+35 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+35 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+35 silly audit   '@babel/parser': [ '7.29.2' ],
+35 silly audit   '@babel/types': [ '7.29.0' ],
+35 silly audit   '@bcoe/v8-coverage': [ '1.0.2' ],
+35 silly audit   '@emnapi/core': [ '1.9.1' ],
+35 silly audit   '@emnapi/runtime': [ '1.9.1' ],
+35 silly audit   '@emnapi/wasi-threads': [ '1.2.0' ],
+35 silly audit   '@esbuild/aix-ppc64': [ '0.27.4' ],
+35 silly audit   '@esbuild/android-arm': [ '0.27.4' ],
+35 silly audit   '@esbuild/android-arm64': [ '0.27.4' ],
+35 silly audit   '@esbuild/android-x64': [ '0.27.4' ],
+35 silly audit   '@esbuild/darwin-arm64': [ '0.27.4' ],
+35 silly audit   '@esbuild/darwin-x64': [ '0.27.4' ],
+35 silly audit   '@esbuild/freebsd-arm64': [ '0.27.4' ],
+35 silly audit   '@esbuild/freebsd-x64': [ '0.27.4' ],
+35 silly audit   '@esbuild/linux-arm': [ '0.27.4' ],
+35 silly audit   '@esbuild/linux-arm64': [ '0.27.4' ],
+35 silly audit   '@esbuild/linux-ia32': [ '0.27.4' ],
+35 silly audit   '@esbuild/linux-loong64': [ '0.27.4' ],
+35 silly audit   '@esbuild/linux-mips64el': [ '0.27.4' ],
+35 silly audit   '@esbuild/linux-ppc64': [ '0.27.4' ],
+35 silly audit   '@esbuild/linux-riscv64': [ '0.27.4' ],
+35 silly audit   '@esbuild/linux-s390x': [ '0.27.4' ],
+35 silly audit   '@esbuild/linux-x64': [ '0.27.4' ],
+35 silly audit   '@esbuild/netbsd-arm64': [ '0.27.4' ],
+35 silly audit   '@esbuild/netbsd-x64': [ '0.27.4' ],
+35 silly audit   '@esbuild/openbsd-arm64': [ '0.27.4' ],
+35 silly audit   '@esbuild/openbsd-x64': [ '0.27.4' ],
+35 silly audit   '@esbuild/openharmony-arm64': [ '0.27.4' ],
+35 silly audit   '@esbuild/sunos-x64': [ '0.27.4' ],
+35 silly audit   '@esbuild/win32-arm64': [ '0.27.4' ],
+35 silly audit   '@esbuild/win32-ia32': [ '0.27.4' ],
+35 silly audit   '@esbuild/win32-x64': [ '0.27.4' ],
+35 silly audit   '@eslint-community/eslint-utils': [ '4.9.1' ],
+35 silly audit   'eslint-visitor-keys': [ '3.4.3', '5.0.1', '4.2.1' ],
+35 silly audit   '@eslint-community/regexpp': [ '4.12.2' ],
+35 silly audit   '@eslint/config-array': [ '0.21.2' ],
+35 silly audit   '@eslint/config-helpers': [ '0.4.2' ],
+35 silly audit   '@eslint/core': [ '0.17.0' ],
+35 silly audit   '@eslint/eslintrc': [ '3.3.5' ],
+35 silly audit   globals: [ '14.0.0', '15.15.0' ],
+35 silly audit   '@eslint/js': [ '9.39.4' ],
+35 silly audit   '@eslint/object-schema': [ '2.1.7' ],
+35 silly audit   '@eslint/plugin-kit': [ '0.4.1' ],
+35 silly audit   '@humanfs/core': [ '0.19.1' ],
+35 silly audit   '@humanfs/node': [ '0.16.7' ],
+35 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+35 silly audit   '@humanwhocodes/retry': [ '0.4.3' ],
+35 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+35 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+35 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+35 silly audit   '@napi-rs/wasm-runtime': [ '1.1.1' ],
+35 silly audit   '@oxc-project/types': [ '0.122.0' ],
+35 silly audit   '@pinojs/redact': [ '0.4.0' ],
+35 silly audit   '@rolldown/binding-android-arm64': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-darwin-arm64': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-darwin-x64': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-freebsd-x64': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-linux-arm-gnueabihf': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-linux-arm64-gnu': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-linux-arm64-musl': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-linux-ppc64-gnu': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-linux-s390x-gnu': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-linux-x64-gnu': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-linux-x64-musl': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-openharmony-arm64': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-wasm32-wasi': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-win32-arm64-msvc': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/binding-win32-x64-msvc': [ '1.0.0-rc.12' ],
+35 silly audit   '@rolldown/pluginutils': [ '1.0.0-rc.12' ],
+35 silly audit   '@standard-schema/spec': [ '1.1.0' ],
+35 silly audit   '@tybys/wasm-util': [ '0.10.1' ],
+35 silly audit   '@types/chai': [ '5.2.3' ],
+35 silly audit   '@types/deep-eql': [ '4.0.2' ],
+35 silly audit   '@types/estree': [ '1.0.8' ],
+35 silly audit   '@types/json-schema': [ '7.0.15' ],
+35 silly audit   '@types/node': [ '22.19.15' ],
+35 silly audit   '@typescript-eslint/eslint-plugin': [ '8.57.2' ],
+35 silly audit   ignore: [ '7.0.5', '5.3.2' ],
+35 silly audit   '@typescript-eslint/parser': [ '8.57.2' ],
+35 silly audit   '@typescript-eslint/project-service': [ '8.57.2' ],
+35 silly audit   '@typescript-eslint/scope-manager': [ '8.57.2' ],
+35 silly audit   '@typescript-eslint/tsconfig-utils': [ '8.57.2' ],
+35 silly audit   '@typescript-eslint/type-utils': [ '8.57.2' ],
+35 silly audit   '@typescript-eslint/types': [ '8.57.2' ],
+35 silly audit   '@typescript-eslint/typescript-estree': [ '8.57.2' ],
+35 silly audit   'balanced-match': [ '4.0.4', '1.0.2' ],
+35 silly audit   'brace-expansion': [ '5.0.5', '1.1.12' ],
+35 silly audit   minimatch: [ '10.2.4', '3.1.5' ],
+35 silly audit   '@typescript-eslint/utils': [ '8.57.2' ],
+35 silly audit   '@typescript-eslint/visitor-keys': [ '8.57.2' ],
+35 silly audit   '@vitest/coverage-v8': [ '4.1.2' ],
+35 silly audit   obug: [ '2.1.1' ],
+35 silly audit   '@vitest/expect': [ '4.1.2' ],
+35 silly audit   '@vitest/mocker': [ '4.1.2' ],
+35 silly audit   '@vitest/pretty-format': [ '4.1.2' ],
+35 silly audit   '@vitest/runner': [ '4.1.2' ],
+35 silly audit   '@vitest/snapshot': [ '4.1.2' ],
+35 silly audit   '@vitest/spy': [ '4.1.2' ],
+35 silly audit   '@vitest/utils': [ '4.1.2' ],
+35 silly audit   acorn: [ '8.16.0' ],
+35 silly audit   'acorn-jsx': [ '5.3.2' ],
+35 silly audit   ajv: [ '6.14.0' ],
+35 silly audit   'ansi-styles': [ '4.3.0' ],
+35 silly audit   argparse: [ '2.0.1' ],
+35 silly audit   'assertion-error': [ '2.0.1' ],
+35 silly audit   'ast-v8-to-istanbul': [ '1.0.0' ],
+35 silly audit   'atomic-sleep': [ '1.0.0' ],
+35 silly audit   'base64-js': [ '1.5.1' ],
+35 silly audit   'better-sqlite3': [ '11.10.0' ],
+35 silly audit   bindings: [ '1.5.0' ],
+35 silly audit   bl: [ '4.1.0' ],
+35 silly audit   buffer: [ '5.7.1' ],
+35 silly audit   callsites: [ '3.1.0' ],
+35 silly audit   chai: [ '6.2.2' ],
+35 silly audit   chalk: [ '4.1.2' ],
+35 silly audit   chownr: [ '1.1.4' ],
+35 silly audit   'color-convert': [ '2.0.1' ],
+35 silly audit   'color-name': [ '1.1.4' ],
+35 silly audit   colorette: [ '2.0.20' ],
+35 silly audit   'concat-map': [ '0.0.1' ],
+35 silly audit   'convert-source-map': [ '2.0.0' ],
+35 silly audit   'cron-parser': [ '5.5.0' ],
+35 silly audit   'cross-spawn': [ '7.0.6' ],
+35 silly audit   dateformat: [ '4.6.3' ],
+35 silly audit   debug: [ '4.4.3' ],
+35 silly audit   'decompress-response': [ '6.0.0' ],
+35 silly audit   'deep-extend': [ '0.6.0' ],
+35 silly audit   'deep-is': [ '0.1.4' ],
+35 silly audit   'detect-libc': [ '2.1.2' ],
+35 silly audit   'end-of-stream': [ '1.4.5' ],
+35 silly audit   'es-module-lexer': [ '2.0.0' ],
+35 silly audit   esbuild: [ '0.27.4' ],
+35 silly audit   'escape-string-regexp': [ '4.0.0' ],
+35 silly audit   eslint: [ '9.39.4' ],
+35 silly audit   'eslint-plugin-no-catch-all': [ '1.1.0' ],
+35 silly audit   'eslint-scope': [ '8.4.0' ],
+35 silly audit   espree: [ '10.4.0' ],
+35 silly audit   esquery: [ '1.7.0' ],
+35 silly audit   esrecurse: [ '4.3.0' ],
+35 silly audit   estraverse: [ '5.3.0' ],
+35 silly audit   'estree-walker': [ '3.0.3' ],
+35 silly audit   esutils: [ '2.0.3' ],
+35 silly audit   'expand-template': [ '2.0.3' ],
+35 silly audit   'expect-type': [ '1.3.0' ],
+35 silly audit   'fast-copy': [ '4.0.2' ],
+35 silly audit   'fast-deep-equal': [ '3.1.3' ],
+35 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+35 silly audit   'fast-levenshtein': [ '2.0.6' ],
+35 silly audit   'fast-safe-stringify': [ '2.1.1' ],
+35 silly audit   'file-entry-cache': [ '8.0.0' ],
+35 silly audit   'file-uri-to-path': [ '1.0.0' ],
+35 silly audit   'find-up': [ '5.0.0' ],
+35 silly audit   'flat-cache': [ '4.0.1' ],
+35 silly audit   flatted: [ '3.4.2' ],
+35 silly audit   'fs-constants': [ '1.0.0' ],
+35 silly audit   fsevents: [ '2.3.3' ],
+35 silly audit   'get-tsconfig': [ '4.13.7' ],
+35 silly audit   'github-from-package': [ '0.0.0' ],
+35 silly audit   'glob-parent': [ '6.0.2' ],
+35 silly audit   'has-flag': [ '4.0.0' ],
+35 silly audit   'help-me': [ '5.0.0' ],
+35 silly audit   'html-escaper': [ '2.0.2' ],
+35 silly audit   husky: [ '9.1.7' ],
+35 silly audit   ieee754: [ '1.2.1' ],
+35 silly audit   'import-fresh': [ '3.3.1' ],
+35 silly audit   imurmurhash: [ '0.1.4' ],
+35 silly audit   inherits: [ '2.0.4' ],
+35 silly audit   ini: [ '1.3.8' ],
+35 silly audit   'is-extglob': [ '2.1.1' ],
+35 silly audit   'is-glob': [ '4.0.3' ],
+35 silly audit   isexe: [ '2.0.0' ],
+35 silly audit   'istanbul-lib-coverage': [ '3.2.2' ],
+35 silly audit   'istanbul-lib-report': [ '3.0.1' ],
+35 silly audit   'istanbul-reports': [ '3.2.0' ],
+35 silly audit   joycon: [ '3.1.1' ],
+35 silly audit   'js-tokens': [ '10.0.0' ],
+35 silly audit   'js-yaml': [ '4.1.1' ],
+35 silly audit   'json-buffer': [ '3.0.1' ],
+35 silly audit   'json-schema-traverse': [ '0.4.1' ],
+35 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+35 silly audit   keyv: [ '4.5.4' ],
+35 silly audit   levn: [ '0.4.1' ],
+35 silly audit   lightningcss: [ '1.32.0' ],
+35 silly audit   'lightningcss-android-arm64': [ '1.32.0' ],
+35 silly audit   'lightningcss-darwin-arm64': [ '1.32.0' ],
+35 silly audit   'lightningcss-darwin-x64': [ '1.32.0' ],
+35 silly audit   'lightningcss-freebsd-x64': [ '1.32.0' ],
+35 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.32.0' ],
+35 silly audit   'lightningcss-linux-arm64-gnu': [ '1.32.0' ],
+35 silly audit   'lightningcss-linux-arm64-musl': [ '1.32.0' ],
+35 silly audit   'lightningcss-linux-x64-gnu': [ '1.32.0' ],
+35 silly audit   'lightningcss-linux-x64-musl': [ '1.32.0' ],
+35 silly audit   'lightningcss-win32-arm64-msvc': [ '1.32.0' ],
+35 silly audit   'lightningcss-win32-x64-msvc': [ '1.32.0' ],
+35 silly audit   'locate-path': [ '6.0.0' ],
+35 silly audit   'lodash.merge': [ '4.6.2' ],
+35 silly audit   luxon: [ '3.7.2' ],
+35 silly audit   'magic-string': [ '0.30.21' ],
+35 silly audit   magicast: [ '0.5.2' ],
+35 silly audit   'make-dir': [ '4.0.0' ],
+35 silly audit   'mimic-response': [ '3.1.0' ],
+35 silly audit   minimist: [ '1.2.8' ],
+35 silly audit   'mkdirp-classic': [ '0.5.3' ],
+35 silly audit   ms: [ '2.1.3' ],
+35 silly audit   nanoid: [ '3.3.11' ],
+35 silly audit   'napi-build-utils': [ '2.0.0' ],
+35 silly audit   'natural-compare': [ '1.4.0' ],
+35 silly audit   'node-abi': [ '3.89.0' ],
+35 silly audit   'on-exit-leak-free': [ '2.1.2' ],
+35 silly audit   once: [ '1.4.0' ],
+35 silly audit   optionator: [ '0.9.4' ],
+35 silly audit   'p-limit': [ '3.1.0' ],
+35 silly audit   'p-locate': [ '5.0.0' ],
+35 silly audit   'parent-module': [ '1.0.1' ],
+35 silly audit   'path-exists': [ '4.0.0' ],
+35 silly audit   'path-key': [ '3.1.1' ],
+35 silly audit   pathe: [ '2.0.3' ],
+35 silly audit   picocolors: [ '1.1.1' ],
+35 silly audit   picomatch: [ '4.0.4' ],
+35 silly audit   pino: [ '9.14.0' ],
+35 silly audit   'pino-abstract-transport': [ '2.0.0', '3.0.0' ],
+35 silly audit   'pino-pretty': [ '13.1.3' ],
+35 silly audit   'strip-json-comments': [ '5.0.3', '2.0.1', '3.1.1' ],
+35 silly audit   'pino-std-serializers': [ '7.1.0' ],
+35 silly audit   postcss: [ '8.5.8' ],
+35 silly audit   'prebuild-install': [ '7.1.3' ],
+35 silly audit   'prelude-ls': [ '1.2.1' ],
+35 silly audit   prettier: [ '3.8.1' ],
+35 silly audit   'process-warning': [ '5.0.0' ],
+35 silly audit   pump: [ '3.0.4' ],
+35 silly audit   punycode: [ '2.3.1' ],
+35 silly audit   'quick-format-unescaped': [ '4.0.4' ],
+35 silly audit   rc: [ '1.2.8' ],
+35 silly audit   'readable-stream': [ '3.6.2' ],
+35 silly audit   'real-require': [ '0.2.0' ],
+35 silly audit   'resolve-from': [ '4.0.0' ],
+35 silly audit   'resolve-pkg-maps': [ '1.0.0' ],
+35 silly audit   rolldown: [ '1.0.0-rc.12' ],
+35 silly audit   'safe-buffer': [ '5.2.1' ],
+35 silly audit   'safe-stable-stringify': [ '2.5.0' ],
+35 silly audit   'secure-json-parse': [ '4.1.0' ],
+35 silly audit   semver: [ '7.7.4' ],
+35 silly audit   'shebang-command': [ '2.0.0' ],
+35 silly audit   'shebang-regex': [ '3.0.0' ],
+35 silly audit   siginfo: [ '2.0.0' ],
+35 silly audit   'simple-concat': [ '1.0.1' ],
+35 silly audit   'simple-get': [ '4.0.1' ],
+35 silly audit   'sonic-boom': [ '4.2.1' ],
+35 silly audit   'source-map-js': [ '1.2.1' ],
+35 silly audit   split2: [ '4.2.0' ],
+35 silly audit   stackback: [ '0.0.2' ],
+35 silly audit   'std-env': [ '4.0.0' ],
+35 silly audit   string_decoder: [ '1.3.0' ],
+35 silly audit   'supports-color': [ '7.2.0' ],
+35 silly audit   'tar-fs': [ '2.1.4' ],
+35 silly audit   'tar-stream': [ '2.2.0' ],
+35 silly audit   'thread-stream': [ '3.1.0' ],
+35 silly audit   tinybench: [ '2.9.0' ],
+35 silly audit   tinyexec: [ '1.0.4' ],
+35 silly audit   tinyglobby: [ '0.2.15' ],
+35 silly audit   tinyrainbow: [ '3.1.0' ],
+35 silly audit   'ts-api-utils': [ '2.5.0' ],
+35 silly audit   tslib: [ '2.8.1' ],
+35 silly audit   tsx: [ '4.21.0' ],
+35 silly audit   'tunnel-agent': [ '0.6.0' ],
+35 silly audit   'type-check': [ '0.4.0' ],
+35 silly audit   typescript: [ '5.9.3' ],
+35 silly audit   'typescript-eslint': [ '8.57.2' ],
+35 silly audit   'undici-types': [ '6.21.0' ],
+35 silly audit   'uri-js': [ '4.4.1' ],
+35 silly audit   'util-deprecate': [ '1.0.2' ],
+35 silly audit   vite: [ '8.0.3' ],
+35 silly audit   vitest: [ '4.1.2' ],
+35 silly audit   which: [ '2.0.2' ],
+35 silly audit   'why-is-node-running': [ '2.3.0' ],
+35 silly audit   'word-wrap': [ '1.2.5' ],
+35 silly audit   wrappy: [ '1.0.2' ],
+35 silly audit   yaml: [ '2.8.3' ],
+35 silly audit   'yocto-queue': [ '0.1.0' ],
+35 silly audit   zod: [ '4.3.6' ],
+35 silly audit   '@onecli-sh/sdk': [ '0.2.0' ],
+35 silly audit   '@types/better-sqlite3': [ '7.6.13' ],
+35 silly audit   fdir: [ '6.5.0' ]
+35 silly audit }
+36 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-win32-x64-msvc
+37 silly reify mark deleted [
+37 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-win32-x64-msvc'
+37 silly reify ]
+38 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-win32-arm64-msvc
+39 silly reify mark deleted [
+39 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-win32-arm64-msvc'
+39 silly reify ]
+40 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-linux-x64-musl
+41 silly reify mark deleted [
+41 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-linux-x64-musl'
+41 silly reify ]
+42 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-linux-x64-gnu
+43 silly reify mark deleted [
+43 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-linux-x64-gnu'
+43 silly reify ]
+44 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-linux-arm64-musl
+45 silly reify mark deleted [
+45 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-linux-arm64-musl'
+45 silly reify ]
+46 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-linux-arm64-gnu
+47 silly reify mark deleted [
+47 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-linux-arm64-gnu'
+47 silly reify ]
+48 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-linux-arm-gnueabihf
+49 silly reify mark deleted [
+49 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-linux-arm-gnueabihf'
+49 silly reify ]
+50 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-freebsd-x64
+51 silly reify mark deleted [
+51 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-freebsd-x64'
+51 silly reify ]
+52 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-darwin-x64
+53 silly reify mark deleted [
+53 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-darwin-x64'
+53 silly reify ]
+54 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-android-arm64
+55 silly reify mark deleted [
+55 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/lightningcss-android-arm64'
+55 silly reify ]
+56 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-win32-x64-msvc
+57 silly reify mark deleted [
+57 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-win32-x64-msvc'
+57 silly reify ]
+58 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-win32-arm64-msvc
+59 silly reify mark deleted [
+59 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-win32-arm64-msvc'
+59 silly reify ]
+60 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-wasm32-wasi
+61 silly reify mark deleted [
+61 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-wasm32-wasi'
+61 silly reify ]
+62 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@napi-rs/wasm-runtime
+63 silly reify mark deleted [
+63 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@napi-rs/wasm-runtime'
+63 silly reify ]
+64 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@emnapi/core
+65 silly reify mark deleted [ '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@emnapi/core' ]
+66 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@emnapi/runtime
+67 silly reify mark deleted [
+67 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@emnapi/runtime'
+67 silly reify ]
+68 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@tybys/wasm-util
+69 silly reify mark deleted [
+69 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@tybys/wasm-util'
+69 silly reify ]
+70 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@emnapi/wasi-threads
+71 silly reify mark deleted [
+71 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@emnapi/wasi-threads'
+71 silly reify ]
+72 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/tslib
+73 silly reify mark deleted [ '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/tslib' ]
+74 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-openharmony-arm64
+75 silly reify mark deleted [
+75 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-openharmony-arm64'
+75 silly reify ]
+76 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-x64-musl
+77 silly reify mark deleted [
+77 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-x64-musl'
+77 silly reify ]
+78 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-x64-gnu
+79 silly reify mark deleted [
+79 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-x64-gnu'
+79 silly reify ]
+80 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-s390x-gnu
+81 silly reify mark deleted [
+81 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-s390x-gnu'
+81 silly reify ]
+82 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-ppc64-gnu
+83 silly reify mark deleted [
+83 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-ppc64-gnu'
+83 silly reify ]
+84 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-arm64-musl
+85 silly reify mark deleted [
+85 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-arm64-musl'
+85 silly reify ]
+86 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-arm64-gnu
+87 silly reify mark deleted [
+87 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-arm64-gnu'
+87 silly reify ]
+88 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-arm-gnueabihf
+89 silly reify mark deleted [
+89 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-linux-arm-gnueabihf'
+89 silly reify ]
+90 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-freebsd-x64
+91 silly reify mark deleted [
+91 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-freebsd-x64'
+91 silly reify ]
+92 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-darwin-x64
+93 silly reify mark deleted [
+93 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-darwin-x64'
+93 silly reify ]
+94 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-android-arm64
+95 silly reify mark deleted [
+95 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@rolldown/binding-android-arm64'
+95 silly reify ]
+96 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/win32-x64
+97 silly reify mark deleted [
+97 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/win32-x64'
+97 silly reify ]
+98 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/win32-ia32
+99 silly reify mark deleted [
+99 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/win32-ia32'
+99 silly reify ]
+100 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/win32-arm64
+101 silly reify mark deleted [
+101 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/win32-arm64'
+101 silly reify ]
+102 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/sunos-x64
+103 silly reify mark deleted [
+103 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/sunos-x64'
+103 silly reify ]
+104 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/openharmony-arm64
+105 silly reify mark deleted [
+105 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/openharmony-arm64'
+105 silly reify ]
+106 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/openbsd-x64
+107 silly reify mark deleted [
+107 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/openbsd-x64'
+107 silly reify ]
+108 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/openbsd-arm64
+109 silly reify mark deleted [
+109 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/openbsd-arm64'
+109 silly reify ]
+110 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/netbsd-x64
+111 silly reify mark deleted [
+111 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/netbsd-x64'
+111 silly reify ]
+112 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/netbsd-arm64
+113 silly reify mark deleted [
+113 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/netbsd-arm64'
+113 silly reify ]
+114 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-x64
+115 silly reify mark deleted [
+115 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-x64'
+115 silly reify ]
+116 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-s390x
+117 silly reify mark deleted [
+117 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-s390x'
+117 silly reify ]
+118 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-riscv64
+119 silly reify mark deleted [
+119 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-riscv64'
+119 silly reify ]
+120 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-ppc64
+121 silly reify mark deleted [
+121 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-ppc64'
+121 silly reify ]
+122 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-mips64el
+123 silly reify mark deleted [
+123 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-mips64el'
+123 silly reify ]
+124 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-loong64
+125 silly reify mark deleted [
+125 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-loong64'
+125 silly reify ]
+126 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-ia32
+127 silly reify mark deleted [
+127 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-ia32'
+127 silly reify ]
+128 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-arm64
+129 silly reify mark deleted [
+129 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-arm64'
+129 silly reify ]
+130 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-arm
+131 silly reify mark deleted [
+131 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/linux-arm'
+131 silly reify ]
+132 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/freebsd-x64
+133 silly reify mark deleted [
+133 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/freebsd-x64'
+133 silly reify ]
+134 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/freebsd-arm64
+135 silly reify mark deleted [
+135 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/freebsd-arm64'
+135 silly reify ]
+136 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/darwin-x64
+137 silly reify mark deleted [
+137 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/darwin-x64'
+137 silly reify ]
+138 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/android-x64
+139 silly reify mark deleted [
+139 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/android-x64'
+139 silly reify ]
+140 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/android-arm64
+141 silly reify mark deleted [
+141 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/android-arm64'
+141 silly reify ]
+142 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/android-arm
+143 silly reify mark deleted [
+143 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/android-arm'
+143 silly reify ]
+144 verbose reify failed optional dependency /Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/aix-ppc64
+145 silly reify mark deleted [
+145 silly reify   '/Volumes/RAID5/Projects/_tools/nanoclaw/node_modules/@esbuild/aix-ppc64'
+145 silly reify ]
+146 http cache fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 0ms (cache hit)
+147 silly packumentCache corgi:https://registry.npmjs.org/tinyglobby cache-miss
+148 http cache @types/better-sqlite3@https://registry.npmjs.org/@types/better-sqlite3/-/better-sqlite3-7.6.13.tgz 0ms (cache hit)
+149 http cache tslib@https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz 0ms (cache hit)
+150 http cache fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz 0ms (cache hit)
+151 silly packumentCache corgi:https://registry.npmjs.org/fs-constants cache-miss
+152 http cache @onecli-sh/sdk@https://registry.npmjs.org/@onecli-sh/sdk/-/sdk-0.2.0.tgz 0ms (cache hit)
+153 silly packumentCache corgi:https://registry.npmjs.org/callsites cache-miss
+154 silly packumentCache corgi:https://registry.npmjs.org/shebang-regex cache-miss
+155 silly packumentCache corgi:https://registry.npmjs.org/@types%2fjson-schema cache-miss
+156 silly packumentCache corgi:https://registry.npmjs.org/@types%2fdeep-eql cache-miss
+157 http cache @napi-rs/wasm-runtime@https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-1.1.1.tgz 0ms (cache hit)
+158 http cache @tybys/wasm-util@https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.1.tgz 0ms (cache hit)
+159 http cache @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.9.1.tgz 0ms (cache hit)
+160 http cache @emnapi/wasi-threads@https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.2.0.tgz 0ms (cache hit)
+161 http cache @emnapi/core@https://registry.npmjs.org/@emnapi/core/-/core-1.9.1.tgz 0ms (cache hit)
+162 silly tarball no local data for fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz. Extracting by manifest.
+163 silly tarball no local data for @types/better-sqlite3@https://registry.npmjs.org/@types/better-sqlite3/-/better-sqlite3-7.6.13.tgz. Extracting by manifest.
+164 silly tarball no local data for @onecli-sh/sdk@https://registry.npmjs.org/@onecli-sh/sdk/-/sdk-0.2.0.tgz. Extracting by manifest.
+165 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 194ms
+166 silly audit report {
+166 silly audit report   'brace-expansion': [
+166 silly audit report     {
+166 silly audit report       id: 1115432,
+166 silly audit report       url: 'https://github.com/advisories/GHSA-f886-m6hf-6m8v',
+166 silly audit report       title: 'brace-expansion: Zero-step sequence causes process hang and memory exhaustion',
+166 silly audit report       severity: 'moderate',
+166 silly audit report       vulnerable_versions: '<5.0.5',
+166 silly audit report       cwe: [Array],
+166 silly audit report       cvss: [Object]
+166 silly audit report     }
+166 silly audit report   ]
+166 silly audit report }
+167 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion cache-miss
+168 http fetch GET 200 https://registry.npmjs.org/@types%2fdeep-eql 544ms (cache miss)
+169 silly packumentCache corgi:https://registry.npmjs.org/@types%2fdeep-eql set size:undefined disposed:false
+170 http fetch GET 200 https://registry.npmjs.org/fs-constants 546ms (cache miss)
+171 silly packumentCache corgi:https://registry.npmjs.org/fs-constants set size:undefined disposed:false
+172 http fetch GET 200 https://registry.npmjs.org/shebang-regex 546ms (cache miss)
+173 silly packumentCache corgi:https://registry.npmjs.org/shebang-regex set size:undefined disposed:false
+174 http fetch GET 200 https://registry.npmjs.org/callsites 897ms (cache miss)
+175 silly packumentCache corgi:https://registry.npmjs.org/callsites set size:undefined disposed:false
+176 http fetch GET 200 https://registry.npmjs.org/tinyglobby 898ms (cache miss)
+177 silly packumentCache corgi:https://registry.npmjs.org/tinyglobby set size:undefined disposed:false
+178 http fetch GET 200 https://registry.npmjs.org/@types/better-sqlite3/-/better-sqlite3-7.6.13.tgz 1104ms (cache miss)
+179 http fetch GET 200 https://registry.npmjs.org/@types%2fjson-schema 1359ms (cache miss)
+180 silly packumentCache corgi:https://registry.npmjs.org/@types%2fjson-schema set size:undefined disposed:false
+181 http fetch GET 200 https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 1360ms (cache miss)
+182 http fetch GET 200 https://registry.npmjs.org/fs-constants/-/fs-constants-1.0.0.tgz 1053ms (cache miss)
+183 http fetch GET 200 https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz 1053ms (cache miss)
+184 http fetch GET 200 https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz 702ms (cache miss)
+185 http fetch GET 200 https://registry.npmjs.org/@onecli-sh/sdk/-/sdk-0.2.0.tgz 1596ms (cache miss)
+186 http fetch GET 200 https://registry.npmjs.org/@types/deep-eql/-/deep-eql-4.0.2.tgz 1384ms (cache miss)
+187 http fetch GET 200 https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.15.tgz 1032ms (cache miss)
+188 http fetch GET 200 https://registry.npmjs.org/brace-expansion 2032ms (cache miss)
+189 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion set size:undefined disposed:false
+190 http fetch GET 200 https://registry.npmjs.org/@types/json-schema/-/json-schema-7.0.15.tgz 953ms (cache miss)
+191 silly packumentCache corgi:https://registry.npmjs.org/minimatch cache-miss
+192 http fetch GET 200 https://registry.npmjs.org/minimatch 1132ms (cache miss)
+193 silly packumentCache corgi:https://registry.npmjs.org/minimatch set size:undefined disposed:false
+194 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fconfig-array cache-miss
+195 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2feslintrc cache-miss
+196 silly packumentCache corgi:https://registry.npmjs.org/eslint cache-miss
+197 http fetch GET 200 https://registry.npmjs.org/@eslint%2fconfig-array 521ms (cache miss)
+198 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fconfig-array set size:undefined disposed:false
+199 http fetch GET 200 https://registry.npmjs.org/@eslint%2feslintrc 523ms (cache miss)
+200 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2feslintrc set size:undefined disposed:false
+201 http fetch GET 200 https://registry.npmjs.org/eslint 527ms (cache miss)
+202 silly packumentCache corgi:https://registry.npmjs.org/eslint set size:undefined disposed:false
+203 silly packumentCache corgi:https://registry.npmjs.org/@eslint-community%2feslint-utils cache-miss
+204 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2feslint-plugin cache-miss
+205 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2fparser cache-miss
+206 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2ftype-utils cache-miss
+207 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2futils cache-miss
+208 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-no-catch-all cache-miss
+209 silly packumentCache corgi:https://registry.npmjs.org/typescript-eslint cache-miss
+210 http fetch GET 200 https://registry.npmjs.org/@eslint-community%2feslint-utils 209ms (cache miss)
+211 silly packumentCache corgi:https://registry.npmjs.org/@eslint-community%2feslint-utils set size:undefined disposed:false
+212 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-no-catch-all 333ms (cache miss)
+213 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-no-catch-all set size:undefined disposed:false
+214 http fetch GET 200 https://registry.npmjs.org/typescript-eslint 394ms (cache miss)
+215 silly packumentCache corgi:https://registry.npmjs.org/typescript-eslint set size:undefined disposed:false
+216 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2ftype-utils 570ms (cache miss)
+217 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2ftype-utils set size:undefined disposed:false
+218 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2fparser 640ms (cache miss)
+219 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2fparser set size:undefined disposed:false
+220 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2futils 951ms (cache miss)
+221 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2futils set size:undefined disposed:false
+222 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2feslint-plugin 1003ms (cache miss)
+223 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2feslint-plugin set size:undefined disposed:false
+224 silly ADD node_modules/fdir
+225 silly ADD node_modules/@types/better-sqlite3
+226 silly ADD node_modules/@onecli-sh/sdk
+227 silly ADD
+228 silly ADD node_modules/tinyglobby
+229 silly ADD node_modules/shebang-regex
+230 silly ADD
+231 silly ADD
+232 silly ADD
+233 silly ADD
+234 silly ADD
+235 silly ADD
+236 silly ADD
+237 silly ADD
+238 silly ADD
+239 silly ADD
+240 silly ADD node_modules/fsevents
+241 silly ADD node_modules/fs-constants
+242 silly ADD node_modules/callsites
+243 silly ADD node_modules/@types/json-schema
+244 silly ADD node_modules/@types/deep-eql
+245 silly ADD
+246 silly ADD
+247 silly ADD
+248 silly ADD
+249 silly ADD
+250 silly ADD
+251 silly ADD
+252 silly ADD
+253 silly ADD
+254 silly ADD
+255 silly ADD
+256 silly ADD
+257 silly ADD
+258 silly ADD
+259 silly ADD
+260 silly ADD
+261 silly ADD
+262 silly ADD
+263 silly ADD
+264 silly ADD
+265 silly ADD
+266 silly ADD
+267 silly ADD
+268 silly ADD
+269 silly ADD
+270 silly ADD
+271 silly ADD
+272 silly ADD
+273 silly ADD
+274 silly ADD
+275 silly ADD
+276 silly ADD
+277 silly ADD
+278 silly ADD
+279 silly ADD
+280 silly ADD
+281 silly ADD
+282 silly ADD
+283 silly ADD
+284 silly ADD
+285 silly ADD
+286 silly ADD
+287 silly ADD
+288 silly ADD
+289 verbose cwd /Volumes/RAID5/Projects/_tools/nanoclaw
+290 verbose os Darwin 25.3.0
+291 verbose node v22.16.0
+292 verbose npm  v10.9.2
+293 verbose exit 0
+294 info ok
