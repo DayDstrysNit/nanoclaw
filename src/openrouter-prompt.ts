@@ -15,8 +15,7 @@ export function buildOpenRouterSystemPrompt(
   const { groupFolder, isMain, assistantName, timezone, toolsAvailable } =
     options;
 
-  let systemPrompt =
-    `You are ${assistantName}, a helpful, concise executive assistant.\n\n`;
+  let systemPrompt = `You are ${assistantName}, a helpful, concise executive assistant.\n\n`;
 
   const now = new Date();
   const localNow = now.toLocaleString('en-US', {
@@ -61,8 +60,7 @@ export function buildOpenRouterSystemPrompt(
       `groups/${groupFolder}/INSTRUCTIONS.md`,
     );
     if (fs.existsSync(groupInstructionsPath)) {
-      systemPrompt +=
-        fs.readFileSync(groupInstructionsPath, 'utf8') + '\n\n';
+      systemPrompt += fs.readFileSync(groupInstructionsPath, 'utf8') + '\n\n';
     }
   } catch {
     // Callers handle any fallback behavior; keep prompt generation best-effort.

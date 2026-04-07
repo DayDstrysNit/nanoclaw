@@ -385,7 +385,7 @@ async function processGroupMessages(chatJid: string): Promise<boolean> {
       );
       await channel.sendMessage(
         chatJid,
-        '*(Auto-compacting conversation history to save context space)*',
+        '*(compacting)*',
       );
       const compactOutput = await runAgent(group, '/compact', chatJid);
       if (compactOutput === 'error') {

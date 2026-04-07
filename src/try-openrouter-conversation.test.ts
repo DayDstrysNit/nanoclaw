@@ -43,10 +43,10 @@ describe('shouldTryOpenRouterConversation', () => {
 
   it('rejects requests that would need a tool-capable agent even if short', () => {
     expect(
-      isSafeNoToolsOpenRouterRequest(
-        [createMessage('Build a docker image.')],
-        { maxMessages: 5, maxChars: 4000 },
-      ),
+      isSafeNoToolsOpenRouterRequest([createMessage('Build a docker image.')], {
+        maxMessages: 5,
+        maxChars: 4000,
+      }),
     ).toBe(false);
   });
 
@@ -68,15 +68,13 @@ describe('shouldTryOpenRouterConversation', () => {
 
   it('rejects temporal prompts that should stay on the full Kal path', () => {
     expect(
-      shouldTryOpenRouterConversation([
-        createMessage('What day is it today?'),
-      ]),
+      shouldTryOpenRouterConversation([createMessage('What day is it today?')]),
     ).toBe(false);
   });
 
   it('rejects slash commands', () => {
-    expect(
-      shouldTryOpenRouterConversation([createMessage('/compact')]),
-    ).toBe(false);
+    expect(shouldTryOpenRouterConversation([createMessage('/compact')])).toBe(
+      false,
+    );
   });
 });
