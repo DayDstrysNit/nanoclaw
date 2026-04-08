@@ -535,8 +535,8 @@ async function runQuery(
           command: 'node',
           args: ['/workspace/project/mcp-servers/gestalt/dist/index.js'],
           env: {
-            SUPABASE_URL: 'http://host.docker.internal:54321',
-            SUPABASE_SERVICE_ROLE_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoic2VydmljZV9yb2xlIiwiaXNzIjoic3VwYWJhc2UiLCJpYXQiOjE3MTQ1MjE2MDAsImV4cCI6MTg5MzQ1NjAwMH0.ZmNBJDiLFvKKag2tt5wEud7pTnIQEvVdkETwDhIs9yc',
+            SUPABASE_URL: process.env.SUPABASE_URL,
+            SUPABASE_SERVICE_ROLE_KEY: process.env.SUPABASE_SERVICE_ROLE_KEY,
           },
         },
       },
